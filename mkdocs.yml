@@ -2,6 +2,7 @@ site_name: 中庸
 nav:
   - 简介: index.md
   - 天命章: 文/天命章.md
+  - 时中章: 文/时中章.md
 
 theme: readthedocs
 
